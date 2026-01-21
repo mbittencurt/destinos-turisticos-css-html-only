@@ -1,0 +1,51 @@
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 2rem;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+
+    .hero-section, .destinations-section, .attraction-section {
+        margin: 1rem auto;
+        padding: 0 0.5rem;
+    }
+
+    .intro-text h2, .attraction-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .attraction-card {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .attraction-image {
+        max-width: 100%;
+    }
+
+    .footer-form input {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .destination-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .footer-contact h3 {
+        font-size: 1.2rem;
+    }
+}

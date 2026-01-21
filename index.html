@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos Turísticos Increíbles</title>
+    <link rel="stylesheet" href="src/css/reset.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/responsive.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Destinos Turísticos Increíbles</h1>
+        <nav id="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="paris.html" class="nav-link">París / Francia</a></li>
+                <li><a href="roma.html" class="nav-link">Roma / Italia</a></li>
+                <li><a href="madrid.html" class="nav-link">Madrid / España</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="intro-text">
+                <h2>Los 3 mejores destinos de Europa</h2>
+                <p>Madrid: La vibrante capital de España, conocida por su rica historia, el Palacio Real y la animada Plaza Mayor. Sus museos, como el Prado, y su vida nocturna hacen de Madrid un destino cultural y festivo.</p>
+                <p>París: La Ciudad de la Luz, famosa por la Torre Eiffel, el Louvre y sus encantadores cafés. París combina arte, moda y gastronomía en un ambiente romántico a orillas del Sena.</p>
+                <p>Roma: La Ciudad Eterna, cuna de la antigua Roma, con el Coliseo, el Foro y la majestuosa Basílica de San Pedro. Roma enamora con su historia milenaria y su deliciosa cucina italiana.</p>
+            </div>
+            <div class="hero-image">
+                <img src="./src/Imagenes/fotot_579.jpg" alt="Puntos turísticos de Madrid, París y Roma" class="destination-img">
+            </div>
+        </section>
+        <section class="destinations-section">
+            <article class="destination-card">
+                <h3>París</h3>
+                <a href="paris.html">
+                    <img src="./src/Imagenes/paris.jpg" alt="Imagen de París con la Torre Eiffel" class="destination-img">
+                </a>
+            </article>
+            <article class="destination-card">
+                <h3>Roma</h3>
+                <a href="roma.html">
+                    <img src="./src/Imagenes/italia-roma.jpg" alt="Imagen de Roma con el Coliseo" class="destination-img">
+                </a>
+            </article>
+            <article class="destination-card">
+                <h3>Madrid</h3>
+                <a href="madrid.html">
+                    <img src="./src/Imagenes/madrid.jpg" alt="Imagen de Madrid con la Plaza Mayor" class="destination-img">
+                </a>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <nav class="footer-nav" aria-label="Navegación secundaria">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="paris.html" class="nav-link">París / Francia</a></li>
+                <li><a href="roma.html" class="nav-link">Roma / Italia</a></li>
+                <li><a href="madrid.html" class="nav-link">Madrid / España</a></li>
+            </ul>
+        </nav>
+        <form method="post" class="footer-form">
+            <label for="email">Dejá tu correo electrónico para recibir actualizaciones:</label>
+            <input type="email" id="email" name="email" placeholder="Tu mejor e-mail" required>
+            <button type="submit" aria-label="Enviar correo">Suscribirse</button>
+        </form>
+        <div class="footer-contact">
+            <h3>Contacto</h3>
+            <p>+54 9 341 333-3333</p>
+            <p>contacto@contacto.com</p>
+        </div>
+        <p class="footer-copyright">© 2025 Destinos Turísticos Increíbles. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
